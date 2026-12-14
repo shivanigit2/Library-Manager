@@ -1,13 +1,41 @@
-# Data files
+# Library Manager with File Storage
 
-- `library-records-sample.csv`: the 6-book sample from the brief.
-- `library-records-test.csv`: 19 good rows and 6 broken ones, on purpose:
-  - B009: bad date
-  - B003: duplicate id
-  - B015: wrong number of columns
-  - B018: unknown status
-  - B020: borrowed without borrower or due date
-  - B022: bad year
-  - and one blank line (skip it quietly).
+## Project Description
+A simple Java console-based Library Management System. It allows users to manage books, search records, borrow books, return books, and check overdue books.
 
-Your loader must keep the good rows and report each broken one by line number.
+## Features
+1. List all books.
+2. Search books by title or author.
+3. Borrow books.
+4. Return books.
+5. Display overdue books.
+6. Save updated records to a CSV file.
+
+## Technologies Used
+- Java
+- ArrayList
+- HashMap
+- Scanner
+- File Handling
+- Exception Handling
+- Object-Oriented Programming
+
+## Project Structure
+- src/edvyro/library/ - Java source files
+- data/ - CSV data files
+- README.md - Project documentation
+
+## How to Run
+Compile the Java files and run the Main class.
+
+```bash
+javac -d out src/edvyro/library/*.java
+java -cp out edvyro.library.Main data/library-records-sample.csv
+```
+
+## Data Files
+- library-records-sample.csv
+- library-records-test.csv
+
+## Author
+Shivani Sree A
